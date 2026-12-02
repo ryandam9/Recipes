@@ -14,6 +14,6 @@ Simple home-cooked recipes, published as a GitHub Pages site. Open `index.html` 
 - Avocado Toast
 - Andhra Curd Rice
 - Banana Avocado Chia Smoothie
-- Banana Choc-Chip Cake
+- Banana Nut & Raisin Cake
 - Herb Falafel
 - Black Bean Veggie Wrap
