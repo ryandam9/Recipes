@@ -1,0 +1,495 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Carrot Walnut Cake</title><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&display=swap">
+<style>
+  :root {
+    --ground: #FFF8EC;
+    --surface: #FFFFFF;
+    --ink: #2E1F17;
+    --ink-soft: #6E5A4C;
+    --line: #F0DFC6;
+    --tomato: #D6402A;
+    --tomato-soft: #FBE1DA;
+    --turmeric: #E9A21A;
+    --turmeric-soft: #FDF0CF;
+    --leaf: #2F7A3E;
+    --leaf-soft: #DDEFDC;
+    --seed: #3B2A20;
+    --on-accent: #FFFFFF;
+    --shadow: 0 10px 30px -12px rgba(120, 50, 20, .25);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --ground: #15201A;
+      --surface: #1D2B23;
+      --ink: #F6EEE3;
+      --ink-soft: #B9AE9F;
+      --line: #2E4036;
+      --tomato: #FF6B52;
+      --tomato-soft: #3A2320;
+      --turmeric: #F7BC45;
+      --turmeric-soft: #36301C;
+      --leaf: #7FCB86;
+      --leaf-soft: #213A2A;
+      --seed: #F6EEE3;
+      --on-accent: #1A120D;
+      --shadow: 0 10px 30px -12px rgba(0, 0, 0, .6);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --ground: #15201A;
+    --surface: #1D2B23;
+    --ink: #F6EEE3;
+    --ink-soft: #B9AE9F;
+    --line: #2E4036;
+    --tomato: #FF6B52;
+    --tomato-soft: #3A2320;
+    --turmeric: #F7BC45;
+    --turmeric-soft: #36301C;
+    --leaf: #7FCB86;
+    --leaf-soft: #213A2A;
+    --seed: #F6EEE3;
+    --on-accent: #1A120D;
+    --shadow: 0 10px 30px -12px rgba(0, 0, 0, .6);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--ground);
+    color: var(--ink);
+    font: 400 16px/1.6 "Newsreader", Georgia, serif;
+    padding-inline: 16px;
+    padding-block: 0 56px;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    margin-top: 16px;
+    border-radius: 28px;
+    padding: clamp(28px, 6vw, 56px) clamp(22px, 5vw, 56px);
+    background:
+      radial-gradient(circle at 88% 20%, var(--turmeric) 0 70px, transparent 71px),
+            radial-gradient(circle at 96% 78%, #FFF8EC 0 46px, transparent 47px),
+      radial-gradient(circle at 78% 92%, var(--turmeric-soft) 0 30px, transparent 31px),
+      #A9481C;
+    color: #FFF6EE;
+  }
+  .eyebrow {
+    display: inline-flex; gap: 8px; align-items: center;
+    font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+    background: rgba(255,255,255,.18);
+    padding: 6px 12px; border-radius: 999px;
+  }
+  h1 {
+    font-family: "Newsreader", Georgia, "Times New Roman", serif;
+    font-weight: 600;
+    font-size: clamp(48px, 10vw, 92px);
+    line-height: .95;
+    margin: 18px 0 14px;
+    text-wrap: balance;
+    max-width: 12ch;
+  }
+  .lede { max-width: 48ch; font-size: 18px; margin: 0; color: #F7E9D8; }
+  .seeds { display: flex; gap: 7px; margin-top: 26px; flex-wrap: wrap; }
+  .seeds span { width: 9px; height: 9px; border-radius: 50%; background: #2A170C; opacity: .6; }
+  .seeds span:nth-child(3n) { background: #FFD27A; opacity: .9; }
+
+  /* Facts strip */
+  .facts {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+    margin: 18px 0 28px;
+  }
+  .fact {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 18px; padding: 14px 16px;
+  }
+  .fact b {
+    display: block; font-size: 22px; font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .fact small { color: var(--ink-soft); font-size: 13px; letter-spacing: .04em; }
+  .fact:nth-child(1) b { color: var(--tomato); }
+  .fact:nth-child(2) b { color: var(--turmeric); }
+  .fact:nth-child(3) b { color: var(--leaf); }
+  .fact:nth-child(4) b { color: var(--tomato); }
+
+  /* Main grid */
+  .main { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px; align-items: start; }
+
+  h2 {
+    font-family: "Newsreader", Georgia, serif; font-weight: 600;
+    font-size: 32px; line-height: 1.1; margin: 0 0 6px;
+  }
+  .sub { color: var(--ink-soft); margin: 0 0 18px; font-size: 14px; }
+
+  .panel {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 24px; padding: 24px; box-shadow: var(--shadow);
+  }
+  .ingredients { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px); }
+
+  .servings {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    background: var(--turmeric-soft); border-radius: 16px; padding: 10px 12px 10px 16px;
+    margin-bottom: 20px;
+  }
+  .servings span { font-weight: 600; }
+  .stepper { display: flex; align-items: center; gap: 10px; }
+  .stepper button {
+    width: 36px; height: 36px; border-radius: 50%; border: 0; cursor: pointer;
+    background: var(--turmeric); color: var(--on-accent); font: 700 20px/1 "Newsreader", Georgia, serif;
+  }
+  .stepper button:disabled { opacity: .4; cursor: default; }
+  .stepper output { min-width: 2ch; text-align: center; font-weight: 700; font-size: 20px; font-variant-numeric: tabular-nums; }
+
+  .group { margin-bottom: 18px; }
+  .group:last-child { margin-bottom: 0; }
+  .group h3 {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700;
+    margin: 0 0 6px; color: var(--ink-soft);
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .g-tomato .dot { background: var(--tomato); }
+  .g-herb .dot { background: var(--leaf); }
+  .g-masala .dot { background: #C9772A; }
+  .g-temper .dot { background: var(--turmeric); }
+
+  ul.items { list-style: none; margin: 0; padding: 0; }
+  ul.items li { border-bottom: 1px dashed var(--line); }
+  ul.items li:last-child { border-bottom: 0; }
+  ul.items label {
+    display: grid; grid-template-columns: 22px 5.2em 1fr; gap: 10px; align-items: baseline;
+    padding: 8px 0; cursor: pointer;
+  }
+  ul.items input { accent-color: var(--leaf); width: 18px; height: 18px; transform: translateY(3px); }
+  .qty { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--tomato); }
+  ul.items input:checked ~ span { text-decoration: line-through; opacity: .5; }
+
+  /* Steps */
+  ol.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; counter-reset: s; }
+  ol.steps li {
+    display: grid; grid-template-columns: 48px 1fr; gap: 16px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+    padding: 18px 20px;
+  }
+  .num {
+    width: 48px; height: 48px; border-radius: 50%;
+    display: grid; place-items: center;
+    font-family: "Newsreader", Georgia, serif; font-size: 22px;
+    color: var(--on-accent);
+  }
+  ol.steps li:nth-child(1) .num { background: var(--tomato); }
+  ol.steps li:nth-child(2) .num { background: var(--turmeric); }
+  ol.steps li:nth-child(3) .num { background: #C9772A; }
+  ol.steps li:nth-child(4) .num { background: var(--ink-soft); }
+  ol.steps li:nth-child(5) .num { background: var(--leaf); }
+  ol.steps li:nth-child(6) .num { background: var(--tomato); }
+  ol.steps h4 { margin: 4px 0 4px; font-size: 18px; font-weight: 700; }
+  ol.steps p { margin: 0; color: var(--ink-soft); }
+  ol.steps p strong { color: var(--ink); font-weight: 600; }
+  .time {
+    display: inline-block; margin-top: 10px;
+    font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 999px;
+    background: var(--leaf-soft); color: var(--leaf);
+  }
+
+  .warn {
+    margin-top: 18px; border-radius: 20px; padding: 18px 20px;
+    background: var(--tomato-soft); border: 1px solid var(--tomato);
+  }
+  .warn b { color: var(--tomato); }
+
+  .extras { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
+  .extra { border-radius: 20px; padding: 20px; }
+  .extra h3 { margin: 0 0 6px; font-size: 16px; }
+  .extra p { margin: 0; }
+  .extra.serve { background: var(--leaf-soft); }
+  .extra.serve h3 { color: var(--leaf); }
+  .extra.short { background: var(--turmeric-soft); }
+  .extra.short h3 { color: #B27400; }
+  :root[data-theme="dark"] .extra.short h3 { color: var(--turmeric); }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .extra.short h3 { color: var(--turmeric); } }
+
+  button:focus-visible, input:focus-visible { outline: 3px solid var(--leaf); outline-offset: 2px; }
+
+  @media (max-width: 820px) {
+    .main { grid-template-columns: 1fr; }
+    .ingredients { position: static; }
+    .facts { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 520px) {
+    .extras { grid-template-columns: 1fr; }
+    ol.steps li { grid-template-columns: 40px 1fr; gap: 12px; padding: 16px; }
+    .num { width: 40px; height: 40px; font-size: 19px; }
+
+  }
+  .back { display:inline-block; margin-top:16px; color: var(--leaf); font-weight:600; text-decoration:none; }
+  .back:hover, .back:focus-visible { text-decoration: underline; }
+
+  .why { margin-top: 18px; border-radius: 20px; padding: 18px 20px; background: var(--leaf-soft); border: 1px solid var(--leaf); }
+  .why b { color: var(--leaf); }
+  .why ul { margin: 8px 0 0; padding-left: 20px; }
+  .why li { margin: 4px 0; }
+  ol.steps li:nth-child(7) .num { background: var(--turmeric); }
+  ol.steps li:nth-child(8) .num { background: #C9772A; }
+  ol.steps li:nth-child(9) .num { background: var(--ink-soft); }
+  ol.steps li:nth-child(10) .num { background: var(--leaf); }
+  .makes { background: var(--turmeric-soft); border-radius: 16px; padding: 12px 16px; margin-bottom: 20px; font-weight: 600; }
+  .hero { display:grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 20px; align-items:center;
+    background: radial-gradient(circle at 85% 30%, #D9743A 0 160px, transparent 161px), #A9481C; }
+  .hero-art svg { width:100%; max-width:380px; height:auto; display:block; margin-left:auto; }
+  .gallery { display:grid; grid-template-columns: repeat(4,1fr); gap:12px; margin: 0 0 28px; }
+  .shot { margin:0; background: var(--surface); border:1px solid var(--line); border-radius:20px; overflow:hidden; }
+  .shot svg { display:block; width:100%; height:auto; }
+  .shot figcaption { padding:10px 14px; font-weight:600; font-size:15px; }
+  .shot figcaption span { color: var(--ink-soft); font-weight:400; }
+  @media (max-width: 820px) { .gallery { grid-template-columns: repeat(2,1fr); } }
+  @media (max-width: 620px) { .hero { grid-template-columns: 1fr; background: radial-gradient(circle at 50% 82%, #D9743A 0 130px, transparent 131px), #A9481C; } .hero-art svg { max-width:260px; margin:0 auto; } }
+  ol.steps ul.acts { margin: 4px 0 0; padding-left: 20px; color: var(--ink); }
+  ol.steps ul.acts li { display: list-item; background: none; border: 0; padding: 2px 0; border-radius: 0; }
+  ol.steps p.tip { margin-top: 10px; padding: 8px 12px; border-radius: 12px; background: var(--turmeric-soft); color: var(--ink); font-size: 15px; }
+  ol.steps li:nth-child(11) .num { background: var(--tomato); }
+  ol.steps li:nth-child(12) .num { background: var(--turmeric); }
+  ul.items label { grid-template-columns: 22px 7em 1fr; }
+</style>
+
+<div class="wrap">
+  <a class="back" href="index.html">← All recipes</a>
+  <header class="hero">
+    <div>
+      <span class="eyebrow">Cake · Multicooker · No butter</span>
+      <h1>Carrot Walnut Cake</h1>
+      <p class="lede">A soft, warmly spiced carrot cake made in the multicooker, packed with carrots, toasted walnuts and dates, and topped with a tangy honey yogurt frosting. No butter, no cream cheese, and about a quarter of the usual sugar.</p>
+    </div>
+    <div class="hero-art"><svg viewBox="0 0 320 260" role="img" aria-label="A slice of carrot cake with white yogurt frosting and walnuts"><ellipse cx="160" cy="214" rx="150" ry="30" fill="#000" opacity=".18"/><ellipse cx="160" cy="206" rx="148" ry="30" fill="#fbf7f0"/><ellipse cx="160" cy="204" rx="122" ry="22" fill="#f1ebe0"/><path d="M70 130 L130 170 L130 206 L70 168 Z" fill="#b8743a"/><path d="M130 170 L250 138 L250 176 L130 206 Z" fill="#d79a55"/><path d="M70 120 L130 160 L130 172 L70 132 Z" fill="#ece1cc"/><path d="M130 160 L250 128 L250 140 L130 172 Z" fill="#f6eee0"/><path d="M70 120 L190 92 L250 128 L130 160 Z" fill="#fffaf0"/><path d="M96 118 q20 -8 40 -2 M150 112 q20 -6 40 4 M120 134 q22 -6 46 0" stroke="#efe5d2" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="#e8742a"><rect x="146" y="182" width="7" height="2.4" rx="1"/><rect x="170" y="176" width="6" height="2.4" rx="1"/><rect x="198" y="170" width="7" height="2.4" rx="1"/><rect x="226" y="162" width="6" height="2.4" rx="1"/><rect x="158" y="194" width="6" height="2.4" rx="1"/><rect x="210" y="184" width="7" height="2.4" rx="1"/><rect x="238" y="170" width="5" height="2.4" rx="1"/><rect x="184" y="190" width="6" height="2.4" rx="1"/><rect x="88" y="160" width="5" height="2.4" rx="1"/><rect x="104" y="176" width="5" height="2.4" rx="1"/></g><g fill="#6e4423"><circle cx="190" cy="184" r="2.2"/><circle cx="220" cy="174" r="2.2"/><circle cx="160" cy="186" r="2"/></g><g><ellipse cx="128" cy="116" rx="9" ry="6" fill="#8a5a2b"/><ellipse cx="126" cy="114" rx="5" ry="3" fill="#a8743d"/><ellipse cx="170" cy="108" rx="9" ry="6" fill="#8a5a2b"/><ellipse cx="168" cy="106" rx="5" ry="3" fill="#a8743d"/><ellipse cx="152" cy="132" rx="9" ry="6" fill="#8a5a2b"/><ellipse cx="150" cy="130" rx="5" ry="3" fill="#a8743d"/><ellipse cx="200" cy="124" rx="8" ry="5.5" fill="#8a5a2b"/><ellipse cx="198" cy="122" rx="4.5" ry="2.8" fill="#a8743d"/><ellipse cx="104" cy="124" rx="7" ry="5" fill="#8a5a2b"/></g><g transform="translate(262 206) rotate(-18)"><path d="M-34 0 L18 -9 Q26 0 18 9 Z" fill="#e8742a"/><path d="M-20 -2 l6 1 M-4 -4 l6 1 M-12 3 l6 -1" stroke="#c75a17" stroke-width="1.5"/><path d="M20 -4 q14 -12 22 -6 M20 0 q16 0 20 8 M20 3 q8 10 16 12" stroke="#4f8a3a" stroke-width="3.5" fill="none" stroke-linecap="round"/></g><g transform="translate(66 214)"><ellipse rx="13" ry="8" fill="#8a5a2b"/><ellipse cx="-2" cy="-2" rx="7" ry="4" fill="#a8743d"/></g><g transform="translate(94 226)"><ellipse rx="11" ry="7" fill="#8a5a2b"/><ellipse cx="-2" cy="-2" rx="6" ry="3.5" fill="#a8743d"/></g></svg></div>
+  </header>
+
+  <section class="facts" aria-label="Recipe at a glance">
+    <div class="fact"><b>1 hr 45</b><small>Total time, plus cooling</small></div>
+    <div class="fact"><b>Easy</b><small>Skill level</small></div>
+    <div class="fact"><b>~75%</b><small>Less added sugar than a classic carrot cake</small></div>
+    <div class="fact"><b>10</b><small>Slices</small></div>
+  </section>
+
+  <section class="gallery" aria-label="How it comes together">
+    <figure class="shot"><svg viewBox="0 0 200 150" role="img" aria-label="Grating carrots on a box grater"><rect width="200" height="150" fill="#fde3d0"/><ellipse cx="100" cy="132" rx="80" ry="8" fill="#000" opacity=".08"/><path d="M70 24 L118 24 L126 128 L62 128 Z" fill="#b9c1c5" stroke="#9aa3a8" stroke-width="2"/><rect x="82" y="14" width="24" height="12" rx="4" fill="#2d2a27"/><g fill="#8a9297"><rect x="76" y="44" width="10" height="3" rx="1.5"/><rect x="96" y="44" width="10" height="3" rx="1.5"/><rect x="74" y="62" width="10" height="3" rx="1.5"/><rect x="96" y="62" width="10" height="3" rx="1.5"/><rect x="72" y="80" width="10" height="3" rx="1.5"/><rect x="98" y="80" width="10" height="3" rx="1.5"/><rect x="70" y="98" width="10" height="3" rx="1.5"/><rect x="100" y="98" width="10" height="3" rx="1.5"/></g><path d="M132 126 Q160 104 186 126 Z" fill="#e8742a"/><path d="M140 122 l8 -6 M154 120 l6 -8 M166 122 l8 -6 M150 112 l10 2" stroke="#f39a52" stroke-width="2.5" stroke-linecap="round"/><g transform="translate(150 60) rotate(30)"><path d="M-30 0 L18 -8 Q24 0 18 8 Z" fill="#e8742a"/><path d="M20 -3 q12 -10 18 -4 M20 2 q12 4 16 10" stroke="#4f8a3a" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg><figcaption>1. Grate <span>the carrots</span></figcaption></figure>
+    <figure class="shot"><svg viewBox="0 0 200 150" role="img" aria-label="Folding carrots, dates and walnuts into the batter"><rect width="200" height="150" fill="#fdf0cf"/><ellipse cx="100" cy="128" rx="74" ry="10" fill="#000" opacity=".08"/><path d="M24 66 Q100 78 176 66 Q168 130 100 132 Q32 130 24 66Z" fill="#dfe8ec" stroke="#b9c8cf" stroke-width="2"/><ellipse cx="100" cy="66" rx="76" ry="14" fill="#eef4f6" stroke="#b9c8cf" stroke-width="2"/><ellipse cx="100" cy="68" rx="64" ry="10" fill="#d9a25e"/><g fill="#e8742a"><rect x="58" y="64" width="8" height="2.4" rx="1"/><rect x="80" y="70" width="7" height="2.4" rx="1"/><rect x="104" y="64" width="8" height="2.4" rx="1"/><rect x="132" y="69" width="7" height="2.4" rx="1"/><rect x="146" y="64" width="6" height="2.4" rx="1"/></g><g fill="#7a4a24"><ellipse cx="72" cy="68" rx="4" ry="2.6"/><ellipse cx="96" cy="66" rx="4" ry="2.6"/><ellipse cx="140" cy="66" rx="4" ry="2.6"/></g><g fill="#4a2a1f"><ellipse cx="88" cy="72" rx="2.6" ry="2"/><ellipse cx="124" cy="71" rx="2.6" ry="2"/></g><path d="M118 70 L150 14" stroke="#c98b45" stroke-width="7" stroke-linecap="round"/><ellipse cx="116" cy="74" rx="10" ry="5" fill="#b8792f"/></svg><figcaption>2. Mix <span>the batter</span></figcaption></figure>
+    <figure class="shot"><svg viewBox="0 0 200 150" role="img" aria-label="Cake cooking in the multicooker pot"><rect width="200" height="150" fill="#ddefdc"/><ellipse cx="100" cy="136" rx="62" ry="8" fill="#000" opacity=".1"/><rect x="40" y="58" width="120" height="76" rx="22" fill="#fbfbfa" stroke="#d9d6d0" stroke-width="2"/><ellipse cx="100" cy="58" rx="60" ry="16" fill="#2d2a27"/><ellipse cx="100" cy="58" rx="52" ry="12" fill="#b8743a"/><ellipse cx="100" cy="57" rx="46" ry="9" fill="#d79a55"/><g fill="#e8742a"><rect x="74" y="54" width="6" height="2" rx="1"/><rect x="104" y="51" width="6" height="2" rx="1"/><rect x="122" y="57" width="6" height="2" rx="1"/><rect x="88" y="60" width="6" height="2" rx="1"/></g><g fill="#7a4a24"><ellipse cx="94" cy="54" rx="3" ry="2"/><ellipse cx="116" cy="60" rx="3" ry="2"/></g><path d="M80 30 q-6-8 0-16 M100 26 q-6-8 0-16 M120 30 q-6-8 0-16" stroke="#9aa3a8" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/><rect x="84" y="92" width="32" height="26" rx="5" fill="#8a8f93"/><circle cx="94" cy="100" r="3" fill="#e0412b"/><circle cx="106" cy="100" r="3" fill="#f2a516"/><rect x="90" y="108" width="20" height="5" rx="2" fill="#c8ccce"/></svg><figcaption>3. Cook <span>on Cake setting</span></figcaption></figure>
+    <figure class="shot"><svg viewBox="0 0 200 150" role="img" aria-label="The cooled cake spread with yogurt frosting and walnuts"><rect width="200" height="150" fill="#f7e6d2"/><ellipse cx="100" cy="122" rx="84" ry="16" fill="#000" opacity=".08"/><ellipse cx="100" cy="116" rx="84" ry="18" fill="#fbf7f0" stroke="#e6ddcf" stroke-width="2"/><path d="M44 78 L44 108 Q100 124 156 108 L156 78 Z" fill="#d79a55"/><g fill="#e8742a"><rect x="56" y="96" width="6" height="2" rx="1"/><rect x="80" y="104" width="6" height="2" rx="1"/><rect x="110" y="104" width="6" height="2" rx="1"/><rect x="136" y="96" width="6" height="2" rx="1"/></g><path d="M44 78 Q44 92 56 90 Q70 96 84 92 Q100 98 116 92 Q132 96 144 90 Q156 92 156 78 Z" fill="#fffaf0"/><ellipse cx="100" cy="76" rx="56" ry="14" fill="#fffaf0"/><g fill="#8a5a2b"><ellipse cx="80" cy="74" rx="5" ry="3.4"/><ellipse cx="100" cy="70" rx="5" ry="3.4"/><ellipse cx="120" cy="76" rx="5" ry="3.4"/><ellipse cx="96" cy="82" rx="5" ry="3.4"/><ellipse cx="134" cy="70" rx="4" ry="3"/><ellipse cx="66" cy="80" rx="4" ry="3"/></g><path d="M150 40 l-26 30" stroke="#9aa3a8" stroke-width="5" stroke-linecap="round"/><path d="M124 70 q-4 6 2 8 l10 -12 z" fill="#b9c1c5"/></svg><figcaption>4. Frost <span>and slice</span></figcaption></figure>
+  </section>
+
+  <div class="main">
+    <aside class="panel ingredients">
+      <h2>Ingredients</h2>
+      <p class="sub">Tick them off as you go.</p>
+      <div class="makes">Makes 1 cake, about 10 slices</div>
+      <div id="groups"></div>
+    </aside>
+
+    <section>
+      <h2>Method</h2>
+      <p class="sub">Every small step, in order. Read it through once before you start.</p>
+      <ol class="steps">
+        <li>
+          <div class="num">1</div>
+          <div>
+            <h4>Strain the yogurt for the frosting (do this first)</h4>
+            <ul class="acts"><li>Put a sieve over a bowl and line it with a paper towel or coffee filter.</li><li>Spoon in the 1 cup (250 g) light Greek yogurt for the frosting.</li><li>Cover and put it in the fridge for at least 2 hours, or overnight.</li></ul>
+            <p class="tip">The water drips out and the yogurt turns thick, like cream cheese. You can do this the night before.</p>
+            <span class="time">2 minutes, then 2+ hours in the fridge</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">2</div>
+          <div>
+            <h4>Toast the walnuts</h4>
+            <ul class="acts"><li>Put all the walnuts (cake and topping) in a dry frying pan. No oil.</li><li>Heat on medium for 4 to 5 minutes, stirring often.</li><li>Take them off when they smell nutty and look a shade darker.</li><li>Tip onto a plate to cool, then chop roughly.</li><li>Keep 2 tbsp aside for the top.</li></ul>
+            <p class="tip">Toasting is the single biggest flavour boost in this cake. Watch closely in the last minute: they burn fast.</p>
+            <span class="time">6 minutes</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">3</div>
+          <div>
+            <h4>Get everything ready</h4>
+            <ul class="acts"><li>Take out 2 bowls: one big, one medium.</li><li>Get a grater, a whisk, a big spoon or spatula, measuring cups and spoons.</li><li>Peel the carrots and grate them on the fine side. You want 2 cups, lightly packed. Don't squeeze out the juice.</li><li>Chop the dates into small pieces, about the size of a raisin.</li><li>Zest the orange on the fine side of the grater (orange part only).</li></ul>
+            <p class="tip">Finely grated carrot melts into the cake and keeps it moist. Coarse shreds stay chewy.</p>
+            <span class="time">10 minutes</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">4</div>
+          <div>
+            <h4>Grease the pot</h4>
+            <ul class="acts"><li>Pour 1 tsp olive oil into the multicooker's inner pot.</li><li>Rub it all over the bottom and sides with a paper towel.</li><li>Add 1 spoon of plain flour, then turn and tap the pot so it sticks everywhere.</li><li>Tip out the loose flour over the sink.</li></ul>
+            <p class="tip">Or cut a circle of baking paper for the bottom. The cake then lifts out easily.</p>
+            <span class="time">2 minutes</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">5</div>
+          <div>
+            <h4>Whisk the wet ingredients</h4>
+            <ul class="acts"><li>In the big bowl, crack in the 2 eggs and add ¼ cup brown sugar.</li><li>Whisk for 1 minute until a little frothy and paler.</li><li>Add ¼ cup olive oil, ¾ cup light Greek yogurt, ¼ cup milk, 1 tsp vanilla and the orange zest.</li><li>Whisk until smooth and all one colour.</li></ul>
+            <p class="tip">Whisking the eggs and sugar first traps air, which helps a lighter cake rise.</p>
+            <span class="time">3 minutes</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">6</div>
+          <div>
+            <h4>Mix the dry ingredients</h4>
+            <ul class="acts"><li>In the medium bowl, add 1 cup wholemeal flour and ¾ cup plain flour.</li><li>Add 1½ tsp baking powder, ½ tsp bicarb soda, 2 tsp cinnamon, ½ tsp ginger, ¼ tsp nutmeg and ¼ tsp salt.</li><li>Stir with a spoon for 30 seconds.</li></ul>
+            <p class="tip">Break up any lumps of bicarb soda with the back of the spoon, or they leave bitter spots.</p>
+            <span class="time">1 minute</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">7</div>
+          <div>
+            <h4>Combine and fold</h4>
+            <ul class="acts"><li>Tip the dry bowl into the wet bowl.</li><li>Fold slowly: scoop from the bottom and turn it over the top.</li><li>When only a few streaks of flour are left, add the carrots, dates and walnuts.</li><li>Fold 8 to 10 more times, just until no dry flour shows.</li></ul>
+            <p class="tip">The batter is thick, like a soft dough. That's right: the carrots release water as it cooks. Don't over-mix.</p>
+            <span class="time">2 minutes</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">8</div>
+          <div>
+            <h4>Fill the pot</h4>
+            <ul class="acts"><li>Spoon the batter into the greased pot and scrape the bowl clean.</li><li>Smooth the top flat with a wet spoon.</li><li>Lift the pot about 2 cm and drop it gently on the bench 2 or 3 times to pop big air bubbles.</li><li>Wipe the outside and bottom of the pot dry.</li></ul>
+            <span class="time">2 minutes</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">9</div>
+          <div>
+            <h4>Start the multicooker</h4>
+            <ul class="acts"><li>Put the pot in the multicooker and turn it a little so it sits flat.</li><li>Close the lid until it clicks.</li><li>Press <strong>Menu</strong> until <strong>Cake</strong> (or Bake) lights up.</li><li>Set <strong>60 minutes</strong> and press <strong>Start</strong>.</li><li>Don't open the lid for the first 45 minutes.</li></ul>
+            <p class="tip">If your model has no Cake setting, use <strong>Rice/Cook</strong>. When it switches to Keep Warm, run it again.</p>
+            <span class="time">60 minutes</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">10</div>
+          <div>
+            <h4>Check if it's cooked</h4>
+            <ul class="acts"><li>When it beeps, open the lid. Keep your face back from the steam.</li><li>Push a skewer into the middle, right to the bottom.</li><li><strong>Clean, or a few moist crumbs:</strong> it's done.</li><li><strong>Wet batter:</strong> close the lid and cook 10 more minutes on Cake, then check again.</li></ul>
+            <p class="tip">The top stays pale in a multicooker. That's fine, because the frosting covers it. The bottom becomes the golden top when you flip it.</p>
+            <span class="time">0–10 minutes</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">11</div>
+          <div>
+            <h4>Cool and turn it out</h4>
+            <ul class="acts"><li>Lift the hot pot out with oven gloves and leave it on a board for 10 minutes.</li><li>Run a knife around the edge.</li><li>Put a plate upside down on the pot, hold both tightly and flip.</li><li>Lift the pot off. Leave the cake to cool <strong>completely</strong>, at least 1 hour.</li></ul>
+            <p class="tip">Frosting a warm cake makes yogurt frosting slide off. Be patient here.</p>
+            <span class="time">1 hr 10</span>
+          </div>
+        </li>
+        <li>
+          <div class="num">12</div>
+          <div>
+            <h4>Frost and slice</h4>
+            <ul class="acts"><li>Tip the thick strained yogurt into a bowl. Throw away the liquid.</li><li>Stir in 1 tbsp honey (or maple syrup), ½ tsp vanilla and a pinch of cinnamon until smooth.</li><li>Spread it over the top of the cooled cake.</li><li>Scatter the 2 tbsp toasted walnuts on top.</li><li>Chill for 30 minutes if you can, then cut into 10 slices.</li></ul>
+            <p class="tip">Wipe the knife between cuts for clean slices.</p>
+            <span class="time">5 minutes, plus chilling</span>
+          </div>
+        </li>
+      </ol>
+
+      <div class="why">
+        <b>What changed from the classic recipe</b>
+        <ul>
+          <li><strong>No butter or cream cheese.</strong> The frosting is thick strained light Greek yogurt with a little honey. This removes most of the saturated fat, which matters for LDL cholesterol.</li>
+          <li><strong>Half the oil, and it's olive oil.</strong> ¼ cup olive oil instead of ½ cup vegetable oil. Extra Greek yogurt keeps it moist.</li>
+          <li><strong>About 75% less added sugar.</strong> ¼ cup brown sugar plus 1 tbsp honey, instead of 1 cup sugar plus 1 cup icing sugar. Dates, orange zest and extra carrot add sweetness.</li>
+          <li><strong>More fibre.</strong> Half wholemeal flour, more carrots and dates.</li>
+          <li><strong>More flavour.</strong> Toasted walnuts, orange zest, ginger and more cinnamon make up for the lost sugar and butter.</li>
+          <li>Eggs added, so the cake holds together and rises with less sugar and fat.</li>
+        </ul>
+      </div>
+
+      <div class="warn">
+        <b>Wet top?</b> Lay a clean tea towel over the pot before closing the lid. It catches the drips.
+      </div>
+    </section>
+  </div>
+
+  <section class="extras">
+    <div class="extra serve">
+      <h3>Swaps</h3>
+      <p>No eggs? Mix 2 tbsp chia seeds with 6 tbsp water, rest 10 minutes and use instead. Raisins instead of dates. Unsweetened soy milk instead of milk. All wholemeal flour works too: the cake is a little denser.</p>
+    </div>
+    <div class="extra short">
+      <h3>Keeping</h3>
+      <p>Frosted: 4 days in a closed box in the fridge. Unfrosted: 2 days at room temperature. Unfrosted slices freeze well for a month.</p>
+    </div>
+  </section>
+
+</div>
+
+<script>
+  const groups = [
+    { name: "Wet", cls: "g-tomato", items: [
+      ["2", "large eggs"],
+      ["¼ cup (50 g)", "brown sugar"],
+      ["¼ cup (60 ml)", "light-tasting olive oil"],
+      ["¾ cup (190 g)", "light Greek yogurt"],
+      ["¼ cup", "milk (low-fat or unsweetened soy)"],
+      ["1 tsp", "vanilla extract"],
+      ["1", "orange, zest only"],
+    ]},
+    { name: "Dry", cls: "g-masala", items: [
+      ["1 cup", "wholemeal flour"],
+      ["¾ cup", "plain (all-purpose) flour"],
+      ["1½ tsp", "baking powder"],
+      ["½ tsp", "bicarb soda (baking soda)"],
+      ["2 tsp", "ground cinnamon"],
+      ["½ tsp", "ground ginger"],
+      ["¼ tsp", "ground nutmeg"],
+      ["¼ tsp", "salt"],
+    ]},
+    { name: "Fold in", cls: "g-herb", items: [
+      ["2 cups", "finely grated carrot (about 3 medium, 250 g)"],
+      ["½ cup (75 g)", "soft dates, chopped"],
+      ["½ cup (50 g)", "walnuts, toasted and chopped"],
+      ["1 tsp", "olive oil to grease the pot"],
+    ]},
+    { name: "Yogurt frosting", cls: "g-temper", items: [
+      ["1 cup (250 g)", "light Greek yogurt, strained"],
+      ["1 tbsp", "honey or maple syrup"],
+      ["½ tsp", "vanilla extract"],
+      ["pinch", "ground cinnamon"],
+      ["2 tbsp", "toasted walnuts, chopped"],
+    ]},
+  ];
+  const checked = new Set();
+  const box = document.getElementById("groups");
+  function render() {
+    box.innerHTML = groups.map((g, gi) => `
+      <div class="group ${g.cls}">
+        <h3><span class="dot"></span>${g.name}</h3>
+        <ul class="items">
+          ${g.items.map(([q, name], ii) => {
+            const id = `ing-${gi}-${ii}`;
+            return `<li><label for="${id}"><input type="checkbox" id="${id}" ${checked.has(id) ? "checked" : ""}><span class="qty">${q}</span><span>${name}</span></label></li>`;
+          }).join("")}
+        </ul>
+      </div>`).join("");
+  }
+  box.addEventListener("change", e => {
+    if (e.target.type === "checkbox") e.target.checked ? checked.add(e.target.id) : checked.delete(e.target.id);
+  });
+  render();
+</script>
+
+</body></html>

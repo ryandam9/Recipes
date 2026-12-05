@@ -17,3 +17,4 @@ Simple home-cooked recipes, published as a GitHub Pages site. Open `index.html` 
 - Banana Nut & Raisin Cake
 - Herb Falafel
 - Black Bean Veggie Wrap
+- Carrot Walnut Cake
